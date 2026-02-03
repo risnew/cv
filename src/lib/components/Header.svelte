@@ -1,4 +1,6 @@
 <script>
+	import { base } from '$app/paths';
+
 	export let name;
 	export let title;
 	export let contact;
@@ -7,7 +9,7 @@
 
 <header class="header-section">
 	{#if showImage}
-		<img src="/profile.jpg" alt="{name} - {title}" class="profile-img" />
+		<img src="{base}/profile.jpg" alt="{name} - {title}" class="profile-img" />
 	{/if}
 	<div class="header-content">
 		<h1>{name}</h1>

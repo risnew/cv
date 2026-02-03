@@ -17,7 +17,6 @@
 				style="animation-delay: {0.05 * i}s"
 				data-tooltip={skill.description}
 				role="listitem"
-				tabindex="0"
 				aria-label="{skill.name}: {skill.description}"
 			>
 				{skill.name}
