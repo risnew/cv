@@ -26,10 +26,6 @@
       "description": "Extensive use at Moxiam for data processing, Jupyter notebooks, machine learning prototypes, and web applications for data annotation."
     },
     {
-      "name": "JavaScript",
-      "description": "Comfortable with frontend development, including interactive web applications and this CV built with Svelte."
-    },
-    {
       "name": "Docker",
       "description": "Built containerized environments at Aptiv for remote hardware access, ensuring consistent development and testing environments."
     },
