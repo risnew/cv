@@ -38,7 +38,7 @@
 		Built with Svelte
 		{#if cvData.contact.github}
 			<a
-				href="https://github.com/{cvData.contact.github}/CV"
+				href="https://github.com/{cvData.contact.github}/cv-svelte"
 				target="_blank"
 				rel="noopener"
 				aria-label="View source on GitHub"
