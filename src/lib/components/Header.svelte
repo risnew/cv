@@ -9,7 +9,7 @@
 
 <header class="header-section">
 	{#if showImage}
-		<img src="{base}/profile.jpg" alt="{name} - {title}" class="profile-img" />
+		<img src="{base}/preview.webp" alt="{name} - {title}" class="profile-img" />
 	{/if}
 	<div class="header-content">
 		<h1>{name}</h1>
