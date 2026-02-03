@@ -1,0 +1,79 @@
+{
+  "name": "William Risne",
+  "title": "Software Engineer",
+  "contact": {
+    "email": "risne99@gmail.com",
+    "phone": "0703935557",
+    "linkedin": "",
+    "github": "risnew"
+  },
+  "summary": "Calm and composed software engineer with a background in data analytics, data operations and DevOps. Experienced in both corporate and startup environments, with roles at Ericsson, Aptiv, and Moxiam.",
+  "skills": [
+    {
+      "name": "C++",
+      "description": "Currently working as a software developer at Ericsson, working with C++ code daily on telecommunications systems."
+    },
+    {
+      "name": "Java",
+      "description": "As part of my role at Ericsson, I automate node tests using Java with frameworks built on JUnit and TestNG."
+    },
+    {
+      "name": "Rust",
+      "description": "At Aptiv, I developed remote Android hardware access tooling in Rust. At Ericsson, we've explored Rust's safety features compared to C++."
+    },
+    {
+      "name": "Python",
+      "description": "Extensive use at Moxiam for data processing, Jupyter notebooks, machine learning prototypes, and web applications for data annotation."
+    },
+    {
+      "name": "JavaScript",
+      "description": "Comfortable with frontend development, including interactive web applications and this CV built with Svelte."
+    },
+    {
+      "name": "Docker",
+      "description": "Built containerized environments at Aptiv for remote hardware access, ensuring consistent development and testing environments."
+    },
+    {
+      "name": "Kubernetes",
+      "description": "Designed and built a service for remote hardware access with dynamic pod creation, enabling URL-based hardware access."
+    }
+  ],
+  "experience": [
+    {
+      "title": "Software Developer",
+      "company": "Ericsson",
+      "via": "Nexer",
+      "period": "2024 - Present",
+      "description": "Working in a cross-functional team developing and maintaining C++ software across 4G, 5G, and other telecom systems.",
+      "achievements": ["Awarded Newcomer of the Year at Nexer: \"He takes initiatives and shows clear signs of wanting to complete his journeys in his tasks. He speaks his mind and is never afraid to fail!\""]
+    },
+    {
+      "title": "Student Engineer",
+      "company": "Aptiv",
+      "period": "2023 - 2024",
+      "description": "Wrote my master's thesis at Aptiv, exploring ways to optimizing their test execution. Furthermore, I developed a remote Android hardware access platform using Rust, Docker, and Kubernetes, enabling teams to access physical devices via URL through dynamically provisioned pods.",
+      "achievements": []
+    },
+    {
+      "title": "Data Operations & Data Analyst",
+      "company": "Moxiam",
+      "period": "2021 - 2023",
+      "description": "Built data processing pipelines and analytical tools in Python. Developed machine learning prototypes and presented insights through Jupyter notebooks. Created a web application for data annotation to improve training dataset quality.",
+      "achievements": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master's Degree in Computer Science",
+      "field": "Algorithms, Languages and Logic",
+      "institution": "Chalmers University of Technology",
+      "period": "2021 - 2023"
+    },
+    {
+      "degree": "Bachelor's Degree in Computer Science",
+      "field": "",
+      "institution": "Chalmers University of Technology",
+      "period": "2018 - 2021"
+    }
+  ]
+}

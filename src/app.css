@@ -1,0 +1,438 @@
+/* CSS Variables */
+:root {
+	--primary-color: #007acc;
+	--primary-hover: #005a87;
+	--accent-shadow: rgba(0, 122, 204, 0.3);
+
+	/* Light mode colors */
+	--bg-color: #f4f6f8;
+	--card-bg: #ffffff;
+	--text-color: #333333;
+	--text-muted: #555555;
+	--text-light: #777777;
+	--border-color: #e0e0e0;
+	--skill-bg: #e6f0ff;
+	--skill-text: #003366;
+	--tooltip-bg: #333333;
+	--tooltip-text: #ffffff;
+}
+
+[data-theme="dark"] {
+	--bg-color: #121212;
+	--card-bg: #2d2d2d;
+	--text-color: #ffffff;
+	--text-muted: #dddddd;
+	--text-light: #bbbbbb;
+	--border-color: #444444;
+	--skill-bg: #3b4a5a;
+	--skill-text: #cce7ff;
+}
+
+/* Base styles */
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+	background: var(--bg-color);
+	color: var(--text-color);
+	margin: 0;
+	padding: 2rem;
+	line-height: 1.7;
+	letter-spacing: 0.3px;
+	transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* CV Container */
+.cv-container {
+	background: var(--card-bg);
+	max-width: 800px;
+	margin: 0 auto;
+	border-radius: 12px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+	padding: 2.5rem 3rem;
+	transition: background 0.3s ease, box-shadow 0.3s ease;
+	position: relative;
+}
+
+[data-theme="dark"] .cv-container {
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Typography */
+h1 {
+	font-size: 2.5rem;
+	margin: 0 0 0.25rem 0;
+	font-weight: 600;
+	letter-spacing: 0.5px;
+	color: var(--text-color);
+}
+
+h2 {
+	color: var(--primary-color);
+	border-bottom: 2px solid var(--border-color);
+	padding-bottom: 0.5rem;
+	margin: 2rem 0 1rem 0;
+	font-size: 1.4rem;
+	font-weight: 600;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+h3 {
+	margin: 0 0 0.25rem 0;
+	font-size: 1.1rem;
+	font-weight: 600;
+	color: var(--text-color);
+}
+
+/* Section styles */
+.section {
+	margin-bottom: 1.5rem;
+}
+
+/* Links */
+a {
+	color: var(--primary-color);
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+/* Buttons */
+.btn {
+	background: var(--primary-color);
+	color: white;
+	border: none;
+	border-radius: 6px;
+	padding: 0.75rem 1.25rem;
+	cursor: pointer;
+	font-size: 0.95rem;
+	font-weight: 500;
+	transition: background 0.2s ease, transform 0.2s ease;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.btn:hover {
+	background: var(--primary-hover);
+	transform: translateY(-1px);
+}
+
+.btn:active {
+	transform: translateY(0);
+}
+
+/* Theme toggle button */
+.theme-toggle {
+	position: absolute;
+	top: 1.5rem;
+	right: 1.5rem;
+	background: var(--primary-color);
+	color: white;
+	border: none;
+	border-radius: 6px;
+	padding: 0.5rem 1rem;
+	cursor: pointer;
+	font-size: 0.9rem;
+	transition: background 0.2s ease;
+}
+
+.theme-toggle:hover {
+	background: var(--primary-hover);
+}
+
+/* Skills */
+.skills-container {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-top: 0.5rem;
+}
+
+.skill-tag {
+	position: relative;
+	background: var(--skill-bg);
+	color: var(--skill-text);
+	padding: 0.4rem 0.9rem;
+	border-radius: 20px;
+	font-size: 0.9rem;
+	font-weight: 500;
+	cursor: default;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-tag:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 4px 12px var(--accent-shadow);
+}
+
+/* Tooltip */
+.skill-tag[data-tooltip]::after {
+	content: attr(data-tooltip);
+	position: absolute;
+	background: var(--tooltip-bg);
+	color: var(--tooltip-text);
+	padding: 0.75rem 1rem;
+	border-radius: 8px;
+	bottom: calc(100% + 10px);
+	left: 50%;
+	transform: translateX(-50%);
+	white-space: normal;
+	min-width: 200px;
+	max-width: 300px;
+	font-size: 0.85rem;
+	font-weight: 400;
+	line-height: 1.5;
+	text-align: left;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.3s ease;
+	z-index: 100;
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.skill-tag[data-tooltip]:hover::after {
+	opacity: 1;
+}
+
+/* Experience & Education entries */
+.entry {
+	margin-bottom: 1.5rem;
+	padding-left: 1rem;
+	border-left: 3px solid var(--primary-color);
+}
+
+.entry-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-bottom: 0.5rem;
+}
+
+.entry-title {
+	margin: 0;
+}
+
+.entry-company {
+	color: var(--text-muted);
+	font-size: 0.95rem;
+}
+
+.entry-period {
+	color: var(--text-light);
+	font-size: 0.9rem;
+	white-space: nowrap;
+}
+
+.entry-description {
+	color: var(--text-muted);
+	font-size: 0.95rem;
+	margin: 0.5rem 0;
+	line-height: 1.6;
+}
+
+.entry-achievements {
+	margin: 0.5rem 0 0 0;
+	padding-left: 1.25rem;
+	color: var(--text-muted);
+	font-size: 0.9rem;
+}
+
+.entry-achievements li {
+	margin-bottom: 0.25rem;
+}
+
+/* Header section */
+.header-section {
+	display: flex;
+	align-items: center;
+	gap: 1.5rem;
+	margin-bottom: 1.5rem;
+	padding-right: 120px;
+}
+
+.profile-img {
+	width: 100px;
+	height: 100px;
+	border-radius: 50%;
+	object-fit: cover;
+	border: 4px solid var(--primary-color);
+	box-shadow: 0 4px 12px var(--accent-shadow);
+}
+
+.contact-info {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	font-size: 0.95rem;
+	margin-top: 0.5rem;
+}
+
+.contact-info a {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+}
+
+/* Summary */
+.summary {
+	font-size: 1.05rem;
+	color: var(--text-muted);
+	line-height: 1.7;
+	margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+	text-align: center;
+	margin-top: 2.5rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--border-color);
+	font-size: 0.9rem;
+	color: var(--text-light);
+}
+
+footer a {
+	color: var(--text-light);
+	margin-left: 0.5rem;
+}
+
+footer a:hover {
+	color: var(--primary-color);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.animate-in {
+	animation: fadeInUp 0.5s ease forwards;
+	opacity: 0;
+}
+
+.animate-delay-1 { animation-delay: 0.1s; }
+.animate-delay-2 { animation-delay: 0.2s; }
+.animate-delay-3 { animation-delay: 0.3s; }
+.animate-delay-4 { animation-delay: 0.4s; }
+.animate-delay-5 { animation-delay: 0.5s; }
+
+/* Print styles */
+@media print {
+	body {
+		background: white;
+		padding: 0;
+	}
+
+	.cv-container {
+		box-shadow: none;
+		padding: 0;
+		max-width: 100%;
+	}
+
+	.theme-toggle,
+	.btn,
+	footer {
+		display: none !important;
+	}
+
+	.skill-tag::after {
+		display: none;
+	}
+
+	h2 {
+		break-after: avoid;
+	}
+
+	.entry {
+		break-inside: avoid;
+	}
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+	body {
+		padding: 1rem;
+	}
+
+	.cv-container {
+		padding: 1.5rem;
+	}
+
+	h1 {
+		font-size: 1.8rem;
+		text-align: center;
+	}
+
+	h2 {
+		font-size: 1.2rem;
+	}
+
+	.header-section {
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		padding-right: 0;
+	}
+
+	.contact-info {
+		flex-direction: column;
+		gap: 0.5rem;
+		align-items: center;
+	}
+
+	.profile-img {
+		width: 80px;
+		height: 80px;
+	}
+
+	.summary {
+		text-align: center;
+	}
+
+	.skills-container {
+		justify-content: center;
+	}
+
+	.skill-tag {
+		font-size: 0.85rem;
+		padding: 0.3rem 0.7rem;
+	}
+
+	.skill-tag[data-tooltip]::after {
+		min-width: 150px;
+		max-width: 200px;
+		font-size: 0.8rem;
+	}
+
+	.theme-toggle {
+		position: static;
+		width: 100%;
+		margin-bottom: 1rem;
+	}
+
+	.btn {
+		width: 100%;
+		justify-content: center;
+	}
+
+	.entry-header {
+		flex-direction: column;
+	}
+}
