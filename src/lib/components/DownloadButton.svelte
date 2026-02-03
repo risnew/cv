@@ -71,8 +71,8 @@
 							<strong style="font-size: 11pt; color: #333;">${job.title}</strong>
 							<span style="font-size: 9pt; color: #777;">${job.period}</span>
 						</div>
-						<p style="margin: 0 0 6px 0; font-size: 10pt; color: #555;">
-							${job.company}${job.via ? ` <span style="color: #777;">(via ${job.via})</span>` : ''}
+						<p style="margin: 0 0 6px 0; font-size: 10pt; color: #007acc; font-weight: 600;">
+							${job.company}${job.via ? ` <span style="color: #777; font-weight: 400;">(via ${job.via})</span>` : ''}
 						</p>
 						<p style="margin: 0; font-size: 9.5pt; color: #555; line-height: 1.5;">${job.description}</p>
 						${job.achievements && job.achievements.length > 0 ? `

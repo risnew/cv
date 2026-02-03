@@ -78,8 +78,9 @@
 	}
 
 	.entry-company {
-		color: var(--text-muted);
+		color: var(--primary-color);
 		font-size: 0.95rem;
+		font-weight: 600;
 	}
 
 	.via {
