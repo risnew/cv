@@ -32,7 +32,7 @@
 		Built with Svelte
 		{#if cvData.contact.github}
 			<a
-				href="https://github.com/{cvData.contact.github}/cv-svelte"
+				href="https://github.com/{cvData.contact.github}/cv"
 				target="_blank"
 				rel="noopener"
 				aria-label="View source on GitHub"
