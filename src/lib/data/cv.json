@@ -1,61 +1,108 @@
 {
   "name": "William Risne",
-  "title": "Software Engineer",
+  "title": "Technical Developer · Project Development",
   "contact": {
     "email": "risne99@gmail.com",
     "phone": "0703935557",
     "linkedin": "",
     "github": "risnew"
   },
-  "summary": "Calm and composed software engineer with a background in data analytics, data operations and DevOps. Experienced in both corporate and startup environments, with roles at Ericsson, Aptiv, and Moxiam.",
+  "summary": "Calm and composed developer who enjoys learning and works best as part of a team. I work with customer projects as well as development, and have a background in data operations and DevOps from both corporate and startup environments at Smart Eye, Ericsson, Aptiv and Moxiam.",
   "skills": [
     {
+      "name": "Customer requirements",
+      "description": "At Smart Eye, I work directly with customers to clarify requirements and turn them into concrete technical work. At Moxiam, I handled customer support."
+    },
+    {
+      "name": "Stakeholder communication",
+      "description": "Take part in technical discussions with customers at Smart Eye, clarifying needs and explaining technical constraints."
+    },
+    {
+      "name": "Cross-functional collaboration",
+      "description": "Work daily in a cross-functional team at Ericsson, coordinating with other teams across 4G and 5G systems in a large multi-site organisation."
+    },
+    {
+      "name": "End-to-end delivery",
+      "description": "Designed and built a remote hardware access platform at Aptiv, from first design to a working service used by other teams."
+    },
+    {
+      "name": "Process improvement",
+      "description": "Master's thesis at Aptiv analysed and proposed ways to optimise how tests are executed."
+    },
+    {
+      "name": "Test strategy & automation",
+      "description": "Automate node tests at Ericsson in Java using JUnit- and TestNG-based frameworks."
+    },
+    {
+      "name": "Data-driven decisions",
+      "description": "Built data pipelines and presented analysis and ML prototypes at Moxiam to support decisions."
+    },
+    {
       "name": "C++",
-      "description": "Currently working as a software developer at Ericsson, working with C++ code daily on telecommunications systems."
+      "description": "Develop and maintain C++ code daily on telecommunications systems at Ericsson."
     },
     {
       "name": "Java",
-      "description": "As part of my role at Ericsson, I automate node tests using Java with frameworks built on JUnit and TestNG."
+      "description": "Automate node tests at Ericsson using frameworks built on JUnit and TestNG."
     },
     {
       "name": "Rust",
-      "description": "At Aptiv, I developed remote Android hardware access tooling in Rust. At Ericsson, we've explored Rust's safety features compared to C++."
+      "description": "Built remote Android hardware access tooling in Rust at Aptiv. At Ericsson, explored Rust's safety features compared to C++."
     },
     {
       "name": "Python",
-      "description": "Extensive use at Moxiam for data processing, Jupyter notebooks, machine learning prototypes, and web applications for data annotation."
+      "description": "Used extensively at Moxiam for data processing, Jupyter notebooks, machine learning prototypes and data annotation web apps."
     },
     {
-      "name": "Docker",
-      "description": "Built containerized environments at Aptiv for remote hardware access, ensuring consistent development and testing environments."
-    },
-    {
-      "name": "Kubernetes",
-      "description": "Designed and built a service for remote hardware access with dynamic pod creation, enabling URL-based hardware access."
+      "name": "Docker & Kubernetes",
+      "description": "Designed and built a containerised service at Aptiv that creates pods on demand, giving teams URL-based access to physical hardware."
     }
   ],
   "experience": [
     {
+      "title": "Technical Developer, Project Development",
+      "company": "Smart Eye",
+      "period": "2026 - Present",
+      "description": "Splitting my time between customer projects and development.",
+      "achievements": [
+        "Work directly with customers on technical questions: clarifying requirements, turning them into concrete solutions and following up on feedback.",
+        "Development ranging from improving and introducing new KPIs in the analytics to platform development.",
+        "Testing and recording, documenting the results and presenting them."
+      ]
+    },
+    {
       "title": "Software Developer",
       "company": "Ericsson",
       "via": "Nexer",
-      "period": "2024 - Present",
-      "description": "Working in a cross-functional team developing and maintaining C++ software across 4G, 5G, and other telecom systems.",
-      "achievements": ["Awarded Newcomer of the Year at Nexer: \"He takes initiatives and shows clear signs of wanting to complete his journeys in his tasks. He speaks his mind and is never afraid to fail!\""]
+      "period": "2024 - 2026",
+      "description": "Member of a cross-functional team developing and maintaining C++ software across 4G, 5G and other telecom systems in a large, multi-site organisation.",
+      "achievements": [
+        "Automated node-level tests in Java (JUnit/TestNG).",
+        "Explored Rust's memory-safety benefits compared to C++.",
+        "Awarded Newcomer of the Year at Nexer: \"He takes initiatives and shows clear signs of wanting to complete his journeys in his tasks. He speaks his mind and is never afraid to fail!\""
+      ]
     },
     {
-      "title": "Student Engineer",
+      "title": "Student Engineer & Master's Thesis",
       "company": "Aptiv",
       "period": "2023 - 2024",
-      "description": "Wrote my master's thesis at Aptiv, exploring ways to optimizing their test execution. Furthermore, I developed a remote Android hardware access platform using Rust, Docker, and Kubernetes, enabling teams to access physical devices via URL through dynamically provisioned pods.",
-      "achievements": []
+      "description": "Master's thesis on optimising test execution, alongside building internal tooling for other engineering teams.",
+      "achievements": [
+        "Designed and built a remote Android hardware access platform (Rust, Docker, Kubernetes). Teams can now reach physical devices through a URL instead of needing the hardware on their desk.",
+        "Analysed the existing test execution process and proposed concrete optimisations as part of the thesis."
+      ]
     },
     {
       "title": "Data Operations & Data Analyst",
       "company": "Moxiam",
       "period": "2021 - 2023",
-      "description": "Built data processing pipelines and analytical tools in Python. Developed machine learning prototypes and presented insights through Jupyter notebooks. Created a web application for data annotation to improve training dataset quality.",
-      "achievements": []
+      "description": "Worked across the data lifecycle at an early-stage startup, where priorities changed quickly and everyone owned the outcome.",
+      "achievements": [
+        "Solely responsible for customer support, and for detecting and handling abnormalities in the data and customer systems.",
+        "Built data processing pipelines and analytical tools in Python.",
+        "Developed machine learning prototypes and presented the insights.",
+        "Built a data annotation web app to improve training-data quality."
+      ]
     }
   ],
   "education": [

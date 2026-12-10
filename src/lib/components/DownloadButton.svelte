@@ -55,15 +55,6 @@
 			<p style="margin: 0 0 16px 0; color: #555; font-size: 10pt; line-height: 1.6;">${cvData.summary}</p>
 
 			<div style="margin-bottom: 16px;">
-				<h2 style="font-size: 13pt; color: #007acc; border-bottom: 2px solid #e0e0e0; padding-bottom: 4px; margin: 0 0 10px 0; font-weight: 600;">Skills</h2>
-				<div style="display: flex; flex-wrap: wrap; gap: 6px;">
-					${cvData.skills.map(s => `
-						<span style="background: #e6f0ff; color: #003366; padding: 4px 12px; border-radius: 15px; font-size: 9pt; font-weight: 500;">${s.name}</span>
-					`).join('')}
-				</div>
-			</div>
-
-			<div style="margin-bottom: 16px;">
 				<h2 style="font-size: 13pt; color: #007acc; border-bottom: 2px solid #e0e0e0; padding-bottom: 4px; margin: 0 0 10px 0; font-weight: 600;">Experience</h2>
 				${cvData.experience.map(job => `
 					<div style="margin-bottom: 14px; padding-left: 12px; border-left: 3px solid #007acc;">

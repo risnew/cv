@@ -3,7 +3,6 @@
 	import cvData from '$lib/data/cv.json';
 	import Header from '$lib/components/Header.svelte';
 	import Summary from '$lib/components/Summary.svelte';
-	import Skills from '$lib/components/Skills.svelte';
 	import Experience from '$lib/components/Experience.svelte';
 	import Education from '$lib/components/Education.svelte';
 	import ThemeToggle from '$lib/components/ThemeToggle.svelte';
@@ -25,8 +24,6 @@
 	/>
 
 	<Summary summary={cvData.summary} />
-
-	<Skills skills={cvData.skills} />
 
 	<Experience experience={cvData.experience} />
 
