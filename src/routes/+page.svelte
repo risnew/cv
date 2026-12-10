@@ -6,7 +6,6 @@
 	import Experience from '$lib/components/Experience.svelte';
 	import Education from '$lib/components/Education.svelte';
 	import ThemeToggle from '$lib/components/ThemeToggle.svelte';
-	import DownloadButton from '$lib/components/DownloadButton.svelte';
 </script>
 
 <svelte:head>
@@ -28,8 +27,6 @@
 	<Experience experience={cvData.experience} />
 
 	<Education education={cvData.education} />
-
-	<DownloadButton {cvData} />
 
 	<footer>
 		Built with Svelte
